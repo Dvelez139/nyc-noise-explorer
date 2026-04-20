@@ -286,9 +286,9 @@ def page_overview(df):
 
     st.divider()
 
-    n = st.slider("Top N loudest streets", 5, 20, 10)   #[ST2]
-    st.subheader(f"Top {n} Streets by Complaints")
-    st.dataframe(get_top_streets(df, n).reset_index(drop=True), use_container_width=True)
+    n = st.slider("Top Number of loudest streets", 5, 20, 10)   #[ST2]
+    st.subheader(f"Top {n} Loudest Streets")
+    st.dataframe(get_top_streets(df, n).reset_index(drop=True), use_container_width=True, hide_index=True)
 
 
 def page_trends(df):
